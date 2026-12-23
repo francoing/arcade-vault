@@ -8,14 +8,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 El desarrollo sigue **Spec Driven Design**: se usan los comandos `/spec` y `/spec-impl` de las skills `Klerith/fernando-skills` (instaladas con `npx skills@latest add Klerith/fernando-skills`). Define la especificación antes de implementar.
 
-## Comandos
+## Skills
+Usa siempre  /frontend-design para hacer interfaces de usuarios
 
-```bash
-npm run dev     # servidor de desarrollo (next dev, con Turbopack)
-npm run build   # build de producción (next build)
-npm run start   # sirve el build de producción (next start)
-npm run lint    # ESLint (eslint-config-next: core-web-vitals + typescript)
-```
 
 No hay framework de tests configurado todavía.
 
