@@ -1,6 +1,6 @@
 # SPEC 01 — MVP visual: todas las pantallas de Arcade Vault
 
-> **Status:** aprobado
+> **Status:** implementado
 > **Depends on:** —
 > **Date:** 2026-12-23
 > **Objective:** Portar las 5 pantallas del prototipo de `references/templates/` a rutas reales de Next.js 16, solo la capa visual, sin implementar ningún juego.
