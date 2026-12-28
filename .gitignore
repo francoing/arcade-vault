@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# playwright (screenshots y artefactos de captura)
+.playwright-screenshots/
+.playwright-mcp/
+*.playwright-screenshot.png
