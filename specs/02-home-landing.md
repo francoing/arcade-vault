@@ -1,6 +1,6 @@
 # SPEC 02 — Landing page (Home) en la raíz
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** SPEC 01
 > **Date:** 2026-12-28
 > **Objective:** Portar la landing de `references/templates/home-about/home.jsx` a una nueva ruta `/`, moviendo la Biblioteca a `/biblioteca` y actualizando el Nav, solo capa visual con datos mock.
