@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Press_Start_2P, JetBrains_Mono } from "next/font/google";
+import { Suspense } from "react";
 import "./globals.css";
 import { SessionProvider } from "@/components/SessionProvider";
 import { Nav } from "@/components/Nav";
@@ -30,7 +31,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div className="av-noise" aria-hidden="true" />
         <div id="root">
           <SessionProvider>
-            <Nav />
+            {/* Nav usa usePathname() (valor de runtime): con cacheComponents
+                necesita su propio límite de Suspense para prerenderizar el shell. */}
+            <Suspense fallback={null}>
+              <Nav />
+            </Suspense>
             <main className="av-main">{children}</main>
             <footer
               style={{
