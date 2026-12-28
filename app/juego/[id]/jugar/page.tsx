@@ -72,7 +72,7 @@ function GamePlayer() {
         >
           JUEGO NO ENCONTRADO
         </div>
-        <Link href="/" className="btn ghost lg">
+        <Link href="/biblioteca" className="btn ghost lg">
           VOLVER AL VAULT
         </Link>
       </div>
@@ -185,7 +185,7 @@ function GamePlayer() {
               <button className="btn" onClick={restart}>
                 JUGAR DE NUEVO
               </button>
-              <Link href="/" className="btn magenta">
+              <Link href="/biblioteca" className="btn magenta">
                 VOLVER AL VAULT
               </Link>
             </div>
