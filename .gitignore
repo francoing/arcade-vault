@@ -45,3 +45,6 @@ next-env.d.ts
 .playwright-screenshots/
 .playwright-mcp/
 *.playwright-screenshot.png
+
+# claude code (settings locales de esta maquina)
+.claude/settings.local.json
