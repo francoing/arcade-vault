@@ -1,6 +1,6 @@
 # SPEC 03 — Página Acerca de + contacto con Resend
 
-> **Status:** Aprobado
+> **Status:** implementado
 > **Depends on:** SPEC 01, SPEC 02
 > **Date:** 2026-12-28
 > **Objective:** Portar la página Acerca de de `references/templates/home-about/about.jsx` a la ruta `/acerca-de` y hacer que su formulario de contacto envíe correos reales con Resend desde un Route Handler.
